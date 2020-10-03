@@ -10,7 +10,7 @@ With Gappein coming in Alpha, we are here mapping out the features we would like
 * [ ] Search in Chat
 * [ ] Set Custom Background to Chat
 * [ ] Share Contacts in Chat
-* [ ] User text profile status
+* [x] User text profile status
 * [ ] Export Chat to WhatsApp
 
 If you want to add any new feature not given in the list, please open a new [issue here](https://github.com/Gappein/Gappein-Chat-SDK/issues) and the project administrators will get in touch with you.
