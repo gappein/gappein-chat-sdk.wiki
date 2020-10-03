@@ -5,10 +5,8 @@ With Gappein coming in Alpha, we are here mapping out the features we would like
 * [x] _User typing in a channel_
 * [ ] Gif Support + Sticker Support
 * [ ] Audio Messages + Video Support in Chat
-* [ ] File Sharing
 * [ ] Mute/Block Chat
 * [x] _Set Custom Background to Chat_
-* [ ] Share Contacts in Chat
 * [x] _User text profile status_
 * [ ] Export Chat to WhatsApp
 
