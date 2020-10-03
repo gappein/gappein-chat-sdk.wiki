@@ -7,7 +7,7 @@ With Gappein coming in Alpha, we are here mapping out the features we would like
 * [ ] Audio Messages + Video Support in Chat
 * [ ] File Sharing
 * [ ] Mute/Block Chat
-* [ ] Set Custom Background to Chat
+* [x] _Set Custom Background to Chat_
 * [ ] Share Contacts in Chat
 * [x] _User text profile status_
 * [ ] Export Chat to WhatsApp
