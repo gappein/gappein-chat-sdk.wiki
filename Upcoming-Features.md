@@ -3,7 +3,7 @@ With Gappein coming in Alpha, we are here mapping out the features we would like
 * [ ] Group Chat
 * [ ] Notifications
 * [x] _User typing in a channel_
-* [x] _Gif Support 
+* [x] _Gif Support_
 * [ ] Sticker Support
 * [ ] Audio Messages + Video Support in Chat
 * [ ] Mute/Block Chat
