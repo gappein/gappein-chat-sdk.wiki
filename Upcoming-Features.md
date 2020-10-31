@@ -9,7 +9,7 @@ With Gappein coming in Alpha, we are here mapping out the features we would like
 * [ ] Mute/Block Chat
 * [x] _Set Custom Background to Chat_
 * [x] _User text profile status_
-* [ ] Export Chat to WhatsApp
+* [X] Export Chat
 
 If you want to add any new feature not given in the list, please open a new [issue here](https://github.com/Gappein/Gappein-Chat-SDK/issues) and the project administrators will get in touch with you.
 
