@@ -10,6 +10,6 @@ If you want to have an integrated Gif support, initialize Gappein in you applica
 If you dont want to have Gif support, initialize Gappein in you application class like,
 
 ```kotlin
-    Gappein.initialize(context")
+    Gappein.initialize(context)
 ```
 
